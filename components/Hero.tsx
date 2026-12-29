@@ -10,12 +10,12 @@ export default function Hero() {
 
       <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
         <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-amber-400 mb-3">
-          Luke 4:17-19
+          Isaiah 61:7
         </p>
         <h1 className="font-sans text-3xl sm:text-5xl font-extrabold uppercase tracking-wide text-white drop-shadow-lg leading-tight">
-          2026: Our Year of{" "}
+          2027: Our Year of{" "}
           <span className="bg-gradient-to-r from-amber-400 via-orange-500 to-red-500 bg-clip-text text-transparent">
-            Divine Mandate
+            Double Honour
           </span>
         </h1>
 
